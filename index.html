@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank you, Lucy 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating hearts live here -->
+  <div id="hearts" aria-hidden="true"></div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <p class="eyebrow">A little something for you</p>
+    <h1>Thank you, <span class="name">Lucy</span></h1>
+    <p class="subtitle">For saying <strong>yes</strong> 💍❤️</p>
+    <a href="#letter" class="btn" id="startBtn">Open my letter 💌</a>
+    <div class="scroll-hint">↓</div>
+  </header>
+
+  <!-- COUNTER -->
+  <section class="counter-section reveal">
+    <h2>Since you said yes…</h2>
+    <div class="counter" id="counter">
+      <div><span id="days">0</span><small>Days</small></div>
+      <div><span id="hours">0</span><small>Hours</small></div>
+      <div><span id="minutes">0</span><small>Minutes</small></div>
+      <div><span id="seconds">0</span><small>Seconds</small></div>
+    </div>
+    <p class="counter-note">…and I'm still the luckiest man alive.</p>
+  </section>
+
+  <!-- LETTER -->
+  <section id="letter" class="letter-section reveal">
+    <div class="letter">
+      <h2>My dear Lucy,</h2>
+      <p id="typed" data-typed></p>
+      <p class="signature">Forever yours,<br /><span>Peter</span></p>
+    </div>
+  </section>
+
+  <!-- REASONS -->
+  <section class="reasons-section reveal">
+    <h2>Why I'm so grateful</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="icon">🌸</div>
+        <h3>Your Smile</h3>
+        <p>It lights up my worst days and makes my best days even better.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🤝</div>
+        <h3>Your Trust</h3>
+        <p>Saying yes to me meant believing in us. I promise to honor that every day.</p>
+      </article>
+      <article class="card">
+        <div class="icon">💖</div>
+        <h3>Your Heart</h3>
+        <p>Kind, warm and beautiful. You make me want to be a better man.</p>
+      </article>
+      <article class="card">
+        <div class="icon">✨</div>
+        <h3>Our Future</h3>
+        <p>I can't wait for every adventure, laugh and quiet moment we'll share.</p>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- PROMISES -->
+  <section class="promises-section reveal">
+    <h2>My promises to you</h2>
+    <ul class="promises">
+      <li>To always listen, and to always make you laugh.</li>
+      <li>To choose you, again and again, every single day.</li>
+      <li>To stand beside you in every dream and every storm.</li>
+      <li>To never stop saying thank you.</li>
+    </ul>
+  </section>
+
+  <!-- FINALE -->
+  <section class="finale reveal">
+    <h2>One more time…</h2>
+    <p class="big">Thank you for saying yes, Lucy.</p>
+    <button class="btn" id="loveBtn">Click if you love me 💕</button>
+    <p id="loveMsg" class="love-msg"></p>
+  </section>
+
+  <footer>
+    <p>Made with ❤️ by Peter, for Lucy</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
